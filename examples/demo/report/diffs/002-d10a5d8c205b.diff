@@ -1,0 +1,10 @@
+--- before
++++ after
+@@ -1,6 +1,6 @@
+ # Authentication
+ 
+-API keys expire after 30 days.
++API keys expire after 7 days.
+ 
+ ```python
+ if token:

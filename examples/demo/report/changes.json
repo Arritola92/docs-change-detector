@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "mode": "demo",
+  "compared_at": "2026-12-23T02:13:24Z",
+  "before_snapshot": "../before/snapshot.json",
+  "after_snapshot": "../after/snapshot.json",
+  "settings": {
+    "formats": [
+      "markdown"
+    ],
+    "onlyMainContent": true,
+    "task_timeout_ms": 60000,
+    "normalizer_version": "line-endings-v1"
+  },
+  "counts": {
+    "changed": 1,
+    "unchanged": 2,
+    "added": 1,
+    "baseline_needed": 1,
+    "skipped": 2,
+    "not_observed": 1
+  },
+  "pages": [
+    {
+      "url": "https://docs.example.com/getting-started",
+      "status": "unchanged",
+      "before_status": "accepted",
+      "after_status": "accepted",
+      "before_file": "../before/pages/001-e18cf1bcd385.md",
+      "after_file": "../after/pages/001-e18cf1bcd385.md",
+      "diff_file": null
+    },
+    {
+      "url": "https://docs.example.com/authentication",
+      "status": "changed",
+      "before_status": "accepted",
+      "after_status": "accepted",
+      "before_file": "../before/pages/002-d10a5d8c205b.md",
+      "after_file": "../after/pages/002-d10a5d8c205b.md",
+      "diff_file": "diffs/002-d10a5d8c205b.diff"
+    },
+    {
+      "url": "https://docs.example.com/retry-policy",
+      "status": "unchanged",
+      "before_status": "accepted",
+      "after_status": "accepted",
+      "before_file": "../before/pages/003-1326d918952a.md",
+      "after_file": "../after/pages/003-1326d918952a.md",
+      "diff_file": null
+    },
+    {
+      "url": "https://docs.example.com/rate-limits",
+      "status": "skipped",
+      "before_status": "accepted",
+      "after_status": "review",
+      "before_file": "../before/pages/004-5bf9ab11f481.md",
+      "after_file": "../after/pages/004-5bf9ab11f481.md",
+      "diff_file": null
+    },
+    {
+      "url": "https://docs.example.com/exports",
+      "status": "skipped",
+      "before_status": "accepted",
+      "after_status": "failed",
+      "before_file": "../before/pages/005-c788055ea4ad.md",
+      "after_file": null,
+      "diff_file": null
+    },
+    {
+      "url": "https://docs.example.com/new-guide",
+      "status": "added",
+      "before_status": null,
+      "after_status": "accepted",
+      "before_file": null,
+      "after_file": "../after/pages/006-490fc1f5a976.md",
+      "diff_file": null
+    },
+    {
+      "url": "https://docs.example.com/import-guide",
+      "status": "baseline_needed",
+      "before_status": "failed",
+      "after_status": "accepted",
+      "before_file": null,
+      "after_file": "../after/pages/007-14b12809ea1f.md",
+      "diff_file": null
+    },
+    {
+      "url": "https://docs.example.com/legacy-guide",
+      "status": "not_observed",
+      "before_status": "accepted",
+      "after_status": null,
+      "before_file": "../before/pages/007-ea1c15146c22.md",
+      "after_file": null,
+      "diff_file": null
+    }
+  ]
+}

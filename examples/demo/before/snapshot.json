@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "mode": "demo",
+  "settings": {
+    "formats": [
+      "markdown"
+    ],
+    "onlyMainContent": true,
+    "task_timeout_ms": 60000,
+    "normalizer_version": "line-endings-v1"
+  },
+  "captured_at": "2026-12-23T02:13:24Z",
+  "pages": [
+    {
+      "url": "https://docs.example.com/getting-started",
+      "captured_at": "2026-12-23T02:13:24Z",
+      "task_id": "fixture-getting-started",
+      "api_status": "completed",
+      "api_success": true,
+      "status": "accepted",
+      "http_status": 200,
+      "truncated": false,
+      "title": "Getting Started",
+      "file": "pages/001-e18cf1bcd385.md",
+      "error_kind": null
+    },
+    {
+      "url": "https://docs.example.com/authentication",
+      "captured_at": "2026-12-23T02:13:24Z",
+      "task_id": "fixture-authentication",
+      "api_status": "completed",
+      "api_success": true,
+      "status": "accepted",
+      "http_status": 200,
+      "truncated": false,
+      "title": "Authentication",
+      "file": "pages/002-d10a5d8c205b.md",
+      "error_kind": null
+    },
+    {
+      "url": "https://docs.example.com/retry-policy",
+      "captured_at": "2026-12-23T02:13:24Z",
+      "task_id": "fixture-retry-policy",
+      "api_status": "completed",
+      "api_success": true,
+      "status": "accepted",
+      "http_status": 200,
+      "truncated": false,
+      "title": "Retry Policy",
+      "file": "pages/003-1326d918952a.md",
+      "error_kind": null
+    },
+    {
+      "url": "https://docs.example.com/rate-limits",
+      "captured_at": "2026-12-23T02:13:24Z",
+      "task_id": "fixture-rate-limits",
+      "api_status": "completed",
+      "api_success": true,
+      "status": "accepted",
+      "http_status": 200,
+      "truncated": false,
+      "title": "Rate Limits",
+      "file": "pages/004-5bf9ab11f481.md",
+      "error_kind": null
+    },
+    {
+      "url": "https://docs.example.com/exports",
+      "captured_at": "2026-12-23T02:13:24Z",
+      "task_id": "fixture-exports",
+      "api_status": "completed",
+      "api_success": true,
+      "status": "accepted",
+      "http_status": 200,
+      "truncated": false,
+      "title": "Exports",
+      "file": "pages/005-c788055ea4ad.md",
+      "error_kind": null
+    },
+    {
+      "url": "https://docs.example.com/import-guide",
+      "captured_at": "2026-12-23T02:13:24Z",
+      "task_id": "fixture-import-guide",
+      "api_status": "completed",
+      "api_success": true,
+      "status": "failed",
+      "http_status": 200,
+      "truncated": false,
+      "title": "Import Guide",
+      "file": null,
+      "error_kind": "missing_markdown"
+    },
+    {
+      "url": "https://docs.example.com/legacy-guide",
+      "captured_at": "2026-12-23T02:13:24Z",
+      "task_id": "fixture-legacy-guide",
+      "api_status": "completed",
+      "api_success": true,
+      "status": "accepted",
+      "http_status": 200,
+      "truncated": false,
+      "title": "Legacy Guide",
+      "file": "pages/007-ea1c15146c22.md",
+      "error_kind": null
+    }
+  ],
+  "note": "Fictional local fixtures; no website or API was contacted.",
+  "finished_at": "2026-12-23T02:13:24Z"
+}

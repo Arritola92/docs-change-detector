@@ -1,0 +1,203 @@
+{
+  "note": "Original fictional local fixtures, not captured SDK/API responses. No URL in this fixture is requested. The example demonstrates text comparison and failure handling, not live collection.",
+  "before": [
+    {
+      "url": "https://docs.example.com/getting-started",
+      "id": "fixture-getting-started",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Getting Started",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Getting started\n\nCreate a workspace, then add a project.\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/authentication",
+      "id": "fixture-authentication",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Authentication",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Authentication\n\nAPI keys expire after 30 days.\n\n```python\nif token:\n    connect(token)\n```\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/retry-policy",
+      "id": "fixture-retry-policy",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Retry Policy",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Retry policy\n\nRetry a completed read only after checking its result.\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/rate-limits",
+      "id": "fixture-rate-limits",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Rate Limits",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Rate limits\n\nThe fictional plan permits 10 requests per minute.\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/exports",
+      "id": "fixture-exports",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Exports",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Exports\n\nExport a project from its settings page.\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/import-guide",
+      "id": "fixture-import-guide",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Import Guide",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": null
+      }
+    },
+    {
+      "url": "https://docs.example.com/legacy-guide",
+      "id": "fixture-legacy-guide",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Legacy Guide",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Legacy guide\n\nThis page is omitted from the second watch list.\n"
+      }
+    }
+  ],
+  "after": [
+    {
+      "url": "https://docs.example.com/getting-started",
+      "id": "fixture-getting-started",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Getting Started",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Getting started\n\nCreate a workspace, then add a project.\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/authentication",
+      "id": "fixture-authentication",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Authentication",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Authentication\n\nAPI keys expire after 7 days.\n\n```python\nif token:\n    connect(token)\n```\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/retry-policy",
+      "id": "fixture-retry-policy",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Retry Policy",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Retry policy\r\n\r\nRetry a completed read only after checking its result.\r\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/rate-limits",
+      "id": "fixture-rate-limits",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Rate Limits",
+          "statusCode": 200
+        },
+        "truncated": true,
+        "markdown": "# Rate limits\n\nThis deliberately truncated fixture ends here."
+      }
+    },
+    {
+      "url": "https://docs.example.com/exports",
+      "id": "fixture-exports",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Exports",
+          "statusCode": 404
+        },
+        "truncated": false,
+        "markdown": "# Not found\n\nA fictional error page.\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/new-guide",
+      "id": "fixture-new-guide",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "New Guide",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# New guide\n\nThis URL is newly added to the local watch list.\n"
+      }
+    },
+    {
+      "url": "https://docs.example.com/import-guide",
+      "id": "fixture-import-guide",
+      "status": "completed",
+      "success": true,
+      "data": {
+        "metadata": {
+          "title": "Import Guide",
+          "statusCode": 200
+        },
+        "truncated": false,
+        "markdown": "# Import guide\n\nChoose a local file and review the preview.\n"
+      }
+    }
+  ]
+}

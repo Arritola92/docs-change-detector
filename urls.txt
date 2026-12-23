@@ -1,0 +1,3 @@
+# Start with a small explicit list of public documentation pages you are permitted to collect.
+https://docs.python.org/3/tutorial/introduction.html
+https://docs.python.org/3/tutorial/controlflow.html
